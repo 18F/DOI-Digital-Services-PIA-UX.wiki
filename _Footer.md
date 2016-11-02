@@ -1,0 +1,1 @@
+[The full DOI Privacy Impact Assessment Guide can be found here](https://www.doi.gov/sites/doi.gov/files/migrated/ocio/information_assurance/privacy/upload/DOI-PIA-Guide-09-30-2014.pdf)
