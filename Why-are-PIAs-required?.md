@@ -4,12 +4,13 @@ The PIA process helps to identify sensitive systems to ensure that appropriate i
 In addition to a completed PIA, the security plan or business rules should include specific access controls and disclosure restrictions for protection of privacy information and implementing Privacy Act requirements when applicable. Identifying sensitive information and awareness of the proper ways of handling that sensitive information are major steps in ensuring that information is protected.
 
 The goals accomplished in completing a PIA include:
- Making informed policy and system design or procurement decisions. These decisions must be based on an understanding of privacy risk and of options available for mitigating that risk;
- Accountability for privacy issues;
- Analyzing both technical and legal compliance with applicable privacy laws and
+- Making informed policy and system design or procurement decisions. These decisions must be based on an understanding of privacy risk and of options available for mitigating that risk;
+- Accountability for privacy issues;
+- Analyzing both technical and legal compliance with applicable privacy laws and
 regulations, as well as accepted privacy policy; and
- Providing documentation on the flow of personal information and information
+- Providing documentation on the flow of personal information and information
 requirements within DOI systems.
+
 The PIA process requires collaboration between the Information System Owner, Program Manager, Information System Security Officer, the Bureau/Office Records Officer, the Bureau/Office Privacy Officer, and the Departmental Privacy Office to ensure potential privacy risks are addressed and appropriate privacy protections are implemented. PIAs must be updated when changes are made to systems that may raise new privacy risks, when there is a change in information handling practices or information collection or at a minimum at least every three years.
 
 #1.1 Personally Identifiable Information
