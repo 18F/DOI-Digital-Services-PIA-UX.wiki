@@ -1,18 +1,15 @@
-Section 6.0 - Contents of a PIA
-6.1 General System Information
+#Section 6.0 - Contents of a PIA
+##6.1 General System Information
 A. Is a PIA required?
 This is a threshold question. Does the system collect, maintain, use or disseminate information about individuals? Indicate whether the system contains information about members of the general public, Federal employees, contractors, or volunteers; or if the system does not contain any information that is identifiable to individuals (e.g., statistical, geographic, financial). DOI policy requires that a PIA be completed for all systems. This threshold question, along with the other questions in Section 1 of the DI-4001 PIA form, helps determine whether the remaining section of the DI-4001 PIA form must be completed. For example, some systems may contain computer code or process information that is not in human readable format, and does not contain any information identifiable to individuals.
 Note that if information on individuals is paired with geographic information and related spatial data, PIAs must be completed for these systems as well. The revised OMB Circular A-16 on “Coordination of Geographic Information, and Related Spatial Data Activities” dated August 19, 2002, requires that those agencies that collect, use, or disseminate geographic information and/or carry out related spatial data activities also comply with Federal government law and policy on privacy protection (see 2.a. and 8.a.7 of the Circular at http://www.whitehouse.gov/omb/circulars_a016_rev/).
 This question is directly related to privacy control AR-2, Privacy Impact and Risk Assessment, which requires organizations to conduct PIAs and assess privacy risk to individuals resulting from the collection, sharing, storing, transmitting, use, and disposal of PII.
+
 B. What is the purpose of the system?
 Describe the purpose of the system, technology, project or other collection and how it relates to the program office’s and Department’s mission. Include the context and background necessary to understand the purpose of the project, the name of the program office conducting the PIA and the name of the system, technology, project or collection being assessed.
 This question is directly related to privacy control AP-2, Purpose Specification, which requires organizations to clearly describe the specific purpose(s) for which PII is collected, used, maintained, and shared in its privacy notices and privacy compliance documentation.
 C. What is the legal authority?
-List all statutory and regulatory authority and Executive Orders for maintenance of the system or information collection to meet an official program mission or goal. Explain how the statutory and regulatory authority permits collection and use of the information. If there is an existing Privacy Act SORN for the system, then the response should reflect the
-15 jll
-  
- Privacy Impact Assessment Guide
-information provided in the authority section of the notice. Do not cite the Privacy Act of 1974 as the authority for the collection or maintenance of information.
+List all statutory and regulatory authority and Executive Orders for maintenance of the system or information collection to meet an official program mission or goal. Explain how the statutory and regulatory authority permits collection and use of the information. If there is an existing Privacy Act SORN for the system, then the response should reflect the information provided in the authority section of the notice. Do not cite the Privacy Act of 1974 as the authority for the collection or maintenance of information.
 This question is directly related to privacy controls AP-1, Authority to Collect, and UL-1, Internal Use.
  AP-1, Authority to Collect, requires organizations to determine the legal authority of the program or activity that permits the collection, use, maintenance and sharing of PII, and to document that authority in privacy compliance documentation.
  UL-1, Internal Use, requires that organizations take steps to ensure that PII is only used for legally authorized purpose(s) and in a manner compatible with the Privacy Act and applicable published system of records notices.
